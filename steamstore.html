@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>One-Time Trigger</title>
+<title>Steam Store Page Asset Editor</title>
 
 <style>
 * {
@@ -466,6 +466,9 @@ input[type="file"] {
 </head>
 
 <body>
+	<div style="display: flex;justify-content: center;width: 100%;">
+		<H1 style="width: 1200px;">Steam Store Page Asset Editor</H1>
+	</div>
 
 <div class="page" id="exportPage">
 
@@ -479,7 +482,6 @@ input[type="file"] {
         type="text"
         id="topTitle"
         class="top-title"
-        value="One-Time Trigger - Final Capsule Art on the Steam Store Page"
         placeholder="输入顶部标题"
       >
 
@@ -498,7 +500,6 @@ input[type="file"] {
         type="text"
         id="gameTitle"
         class="game-title"
-        value="One-Time Trigger"
         placeholder="输入游戏名称"
       >
 
@@ -965,7 +966,7 @@ async function exportImage() {
 
     const name=(
       document.getElementById("gameTitle").value.trim()||
-      "One-Time Trigger"
+      "Untitled"
     ).replace(/[\\/:*?"<>|]/g,"_");
 
     const canvas=renderPage();
