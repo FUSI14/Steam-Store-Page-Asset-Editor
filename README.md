@@ -1,2 +1,14 @@
-# Steam-Store-Page-Preview-Image-Export-Steam-
-Steam Store Page Preview &amp; Image Export Steam商店页展示预览和导出预览图
+# Steam Store 页面素材编辑器
+
+这是一个纯前端的 Steam 商店页面视觉稿编辑工具，可在浏览器中预览并导出页面图片。
+
+## 功能
+
+- 编辑游戏标题与商店页面文案
+- 上传主图、缩略图和页面背景
+- 将当前页面导出为 PNG 图片
+- 附带 CRT 电视屏幕效果展示页
+
+## 使用
+
+将项目文件放在同一目录中，直接用浏览器打开 `steamstore.html` 即可使用。点击对应图片区域上传素材，完成后点击导出按钮保存 PNG。
