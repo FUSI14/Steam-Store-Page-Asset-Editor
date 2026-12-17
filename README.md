@@ -1,3 +1,17 @@
+# Steam Store Page Asset Editor
+
+A lightweight, browser-based tool for editing a Steam store page mockup and exporting it as an image.
+
+## Features
+
+- Edit the game title and store page text
+- Upload the main image, thumbnails, and page background
+- Export the current page as a PNG image
+- Includes a separate page with a CRT television screen effect
+
+## Usage
+
+Keep the project files in the same directory and open `steamstore.html` in a browser. Click an image area to upload an asset, then use the export button to save the page as a PNG.
 # Steam Store 页面素材编辑器
 
 这是一个纯前端的 Steam 商店页面视觉稿编辑工具，可在浏览器中预览并导出页面图片。
